@@ -10,6 +10,7 @@ controls are as follows:
 **SPACE** > Jump  
 **Left Mouse** > Destroy  
 **Right Mouse** > Place  
+**CAPSLOCK** > Toggle Placement Mode  
 **1-7** > Block Selection  
 
 ## What are the currently implemented blocks?
